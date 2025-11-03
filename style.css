@@ -1,0 +1,109 @@
+/* ---------- Global Reset ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ---------- Body ---------- */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(145deg, #0d1117, #161b22);
+  color: #c9d1d9;
+}
+
+/* ---------- Main Container ---------- */
+div {
+  background: #1e232a;
+  padding: 50px 60px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(88, 166, 255, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #30363d;
+}
+
+div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(56, 139, 253, 0.25);
+}
+
+/* ---------- Heading ---------- */
+h1.container {
+  font-size: 1.8rem;
+  color: #58a6ff;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+/* ---------- Counter Display ---------- */
+#counter {
+  font-size: 4rem;
+  font-weight: 700;
+  margin: 25px 0;
+  color: #f0f6fc;
+  background: #0d1117;
+  border-radius: 15px;
+  padding: 25px 50px;
+  box-shadow: inset 0 4px 10px rgba(88, 166, 255, 0.1);
+  border: 1px solid #30363d;
+  transition: all 0.3s ease;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  border: none;
+  padding: 12px 25px;
+  margin: 10px;
+  border-radius: 10px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Increment Button */
+#incremenet {
+  background: linear-gradient(145deg, #238636, #2ea043);
+  color: #fff;
+}
+
+#incremenet:hover {
+  background: linear-gradient(145deg, #2ea043, #3fb950);
+  box-shadow: 0 0 10px rgba(46, 160, 67, 0.5);
+  transform: scale(1.05);
+}
+
+/* Decrement Button */
+#decrement {
+  background: linear-gradient(145deg, #da3633, #f85149);
+  color: #fff;
+}
+
+#decrement:hover {
+  background: linear-gradient(145deg, #f85149, #da3633);
+  box-shadow: 0 0 10px rgba(248, 81, 73, 0.4);
+  transform: scale(1.05);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 500px) {
+  div {
+    padding: 30px;
+  }
+
+  #counter {
+    font-size: 3rem;
+    padding: 15px 25px;
+  }
+
+  button {
+    font-size: 1.2rem;
+    padding: 10px 18px;
+  }
+}
